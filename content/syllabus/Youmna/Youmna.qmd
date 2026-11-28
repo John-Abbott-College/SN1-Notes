@@ -487,11 +487,12 @@ Go over:
 # Tuesday Section: Dec 1 
 ## 📚 Prep 
 - Start the Assignment 4 
+- Complete all the practice questions on Lists. 
 
 ## 💻 In class
-- Quiz 8 (1%): Paired lists and filtering 
+- **Quiz 8 (1%)**: Paired lists and filtering 
 - BREAK
-- Assignment 4 (Demod in class)
+- Assignment 4 <span style="color:red">**Must be completed in class**</span>
 
 ## 🚀 After class
 - Review for the Final exam
@@ -500,15 +501,14 @@ Go over:
 
 
 ## 📚 Prep 
-- Try **Q4* and **Q5** from the [Fall 2024 Final]https://john-abbott-college.github.io/SN1-Notes/final_exam_prep/final_exam_f24/final_exam_f24.html{target="_blank"}
-- Complete [all the List practice problems](https://john-abbott-college.github.io/SN1-Notes/topics/11_lists/exercises/lists/lists.html){target="_blank"}
-- Start Final exam review
+- Start the Assignment 4
+- Try **Q3**, **Q4**, **Q6** from this [previous Final](https://john-abbott-college.github.io/SN1-Notes/final_exam_prep/final_exam_f24/final_exam_f24.html){target="_blank"}
 
 ## 💻 In class
-- Start Assignment 4 (to completed at home)
-- BREAK
 - Final exam review 
-- Quiz 9 (2%): Final Review
+- BREAK
+- **Quiz 9 (2%)**: Final Review
+- Work on Assignment 4 
 
 
 ## 🚀 After class
@@ -519,86 +519,22 @@ Go over:
 :::
 
 
-# Week 15 (Tuesday group only December 8)
+# Week 15
+
+## Tuesday Section Only: Dec 8 (Last class)
 
 ## 📚 Prep 
-- Try **Q4* and **Q5** from the [Fall 2024 Final]https://john-abbott-college.github.io/SN1-Notes/final_exam_prep/final_exam_f24/final_exam_f24.html{target="_blank"}
+- Try **Q3**, **Q4**, **Q6** from the [Fall 2024 Final](https://john-abbott-college.github.io/SN1-Notes/final_exam_prep/final_exam_f24/final_exam_f24.html){target="_blank"}
 - Complete [all the List practice problems](https://john-abbott-college.github.io/SN1-Notes/topics/11_lists/exercises/lists/lists.html){target="_blank"}
 - Start Final exam review
 
 ## 💻 In class
-- Quiz 9 (2%): Final Review
-- Free time to ask questions. 
+- Final exam review 
+- BREAK
+- **Quiz 9 (2%)**: Final Review
+- Free preiod to ask questions
 
 ## 🚀 After class
 - Study for the Final 
-
-
-
--->
-
-
-
-
-
-
-<!-- 
-
-
-
-# Week 14
-::: {.panel-tabset}
-
-# Tuesday Section: Dec 1 
-## 📚 Prep 
-
-## 💻 In class
-- Quiz 9 (2%): Final Review
-- BREAK
-- Assignment 4
-
-## 🚀 After class
-- Complete the Assignment 4
-
-# Friday Section: Dec 4 (Last session)
-
-
-## 📚 Prep 
-- [Finding elements in a list](https://john-abbott-college.github.io/SN1-Notes/topics/11_lists/04_list_inclusion/04_list_inclusion.html){target="_blank"}
-- Try **Q4* and **Q5** from the [Fall 2024 Final]https://john-abbott-college.github.io/SN1-Notes/final_exam_prep/final_exam_f24/final_exam_f24.html{target="_blank"}
-- Complete [all the List practice problems](https://john-abbott-college.github.io/SN1-Notes/topics/11_lists/exercises/lists/lists.html){target="_blank"}
-- Start Final exam review
-
-## 💻 In class
-- Quiz 9 (2%): Final Review
-- BREAK
-- Assignment 4
-
-## 🚀 After class
-- Complete the Assignment 4
-
-
-:::
-
-
-# Week 15
-::: {.panel-tabset}
-
-
-# Tuesday Section: Dec 8
-## 📚 Prep 
-
-## 💻 In class
-- Quiz 9 (2%): Final Review
-
-
-## 🚀 After class
-
-:::
-
-
--->
-
-
 
 
