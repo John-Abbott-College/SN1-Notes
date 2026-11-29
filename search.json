@@ -487,7 +487,7 @@
     "href": "syllabus/Youmna/Youmna.html#in-class-18",
     "title": "Youmna",
     "section": "💻 In class",
-    "text": "💻 In class\n\nFinal exam review\nBREAK\nQuiz 9 (2%): Final Review\nWork on Assignment 4"
+    "text": "💻 In class\n\nFinal exam review\nBREAK\nQuiz 9 (2%): Final Review\nWork on Assignment 4 Must be completed before midnight"
   },
   {
     "objectID": "syllabus/Youmna/Youmna.html#after-class-18",
@@ -3712,13 +3712,6 @@
     "title": "Final Exam Topics",
     "section": "Functions",
     "text": "Functions\n\nUse a default parameter value in a function definition"
-  },
-  {
-    "objectID": "final_exam_prep/final_exam_topics.html#type-hinting",
-    "href": "final_exam_prep/final_exam_topics.html#type-hinting",
-    "title": "Final Exam Topics",
-    "section": "Type hinting",
-    "text": "Type hinting\n\nAdd type hinting on a function signature or variable definition"
   },
   {
     "objectID": "final_exam_prep/final_exam_topics.html#while-loops",
