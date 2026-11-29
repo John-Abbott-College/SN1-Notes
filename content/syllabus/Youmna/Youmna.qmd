@@ -508,7 +508,7 @@ Go over:
 - Final exam review 
 - BREAK
 - **Quiz 9 (2%)**: Final Review
-- Work on Assignment 4 
+- Work on Assignment 4 <span style="color:red">**Must be completed before midnight**</span>
 
 
 ## 🚀 After class
