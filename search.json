@@ -3728,13 +3728,6 @@
     "text": "Additional List topics\nThe following topics are not mandatory but may be helpful for some questions.\n\nUse the functions sum(), max(), min()\nUse the methods .index(),.insert(),.sort(), .reverse(), .remove()\nLoop over the elements and indices of a list with enumerate()\nLoop over paired lists with zip()"
   },
   {
-    "objectID": "final_exam_prep/final_exam_topics.html#numpy",
-    "href": "final_exam_prep/final_exam_topics.html#numpy",
-    "title": "Final Exam Topics",
-    "section": "Numpy",
-    "text": "Numpy\n\nUse np.array() instead of lists to apply a formula to a list of numbers\nUse np.linspace() to create an array of numbers from start to stop with a fractional step"
-  },
-  {
     "objectID": "final_exam_prep/upenn_exam_practice_f24/upenn_exam_practice_f24.html",
     "href": "final_exam_prep/upenn_exam_practice_f24/upenn_exam_practice_f24.html",
     "title": "📝 U of Pennsylvania",
