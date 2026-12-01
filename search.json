@@ -63,13 +63,6 @@
     "text": "Question 6 - Los Pollos Hermanos 🐓👒\nYour distant relative makes delicious burritos, and you believe they should start selling them. They’ve come up with the following pricing model:\n\nThe first two burritos are $12 each\nAny additional burritos are $6 each\n\nCreate a Python program that:\n\nStores the number of burritos in a variable (this value may change)\nCalculates the total cost for this order, formatted to two decimal places\nFull marks are awarded for the most logically sound program that adheres to best-practices\n\n\n\n👀 Hint\n\n\nUse conditionals 👀\n\n\n\n\n✅ Solution\n\n\n    desired_burritos = 42 # many burritos\n    standard_price = 12\n    bulk_price = 6\n    total_burrito_cost = 0\n\n    if desired_burritos &lt;= 0:\n        total_burrito_cost = 0 # can't charge negative money lol\n    if 0 &lt; desired_burritos &lt;= 2:\n        total_burrito_cost = desired_burritos * standard_price\n    if 0 &lt; desired_burritos &gt; 2:\n        first_two_cost = 2 * standard_price\n        additional_cost = (desired_burritos - 2) * bulk_price\n        total_burrito_cost = first_two_cost + additional_cost\n\n    print(f\"That will be ${total_burrito_cost:.2f} for your 100% legal burritos\")"
   },
   {
-    "objectID": "final_exam_prep/final_exam_f24/final_exam_f24.html",
-    "href": "final_exam_prep/final_exam_f24/final_exam_f24.html",
-    "title": "📝 Fall 2024",
-    "section": "",
-    "text": "The document below shows questions asked in the Fall 2024 edition of this class.\nThe answers for each question are intended to be written in a separate answer booklet. You can download and print an example answer booklet by clicking this link.\nSolutions will not be provided – you are encouraged to create your own solutions using your access to Thonny/Pycharm to double check your answers.\n\n\nDownload the PDF containing this exam."
-  },
-  {
     "objectID": "syllabus/Youmna/Youmna.html",
     "href": "syllabus/Youmna/Youmna.html",
     "title": "Youmna",
@@ -3845,12 +3838,5 @@
     "title": "📝 Winter 2025",
     "section": "Question 11 - Pascal’s Triangle (6 marks)",
     "text": "Question 11 - Pascal’s Triangle (6 marks)\nPascal’s triangle is a simple method to determine the coefficients of the expanded math formula (a+b)**n\n\n\n\ndemo\n\n\nEach row of Pascal’s triangle is determined by using the previous row in the following manner…\n\nthe new row starts with 1\neach preceding element of the row is the sum of the previous row’s diagonal elements.\nthe new row’s last element is a 1\n\nCode a function next_pascal(row: list) -&gt; list that\n\ntakes a row of Pascal’s triangle as a parameter and\nreturns the next row in the triangle in a list.\n\nExample:\nrow = [1,4,6,4,1]\nnew_row = next_pascal(row)\nprint(new_row)      # [1,5,10,10,5,1]\nWrite a python program that\n\ntakes n as input (ask the user) the height of the pascal triangle (row number) and\nprints the pascal triangle.\nNOTE: Use your function next_pascal\n\nExample output for n = 5\n[1]\n[1, 1]\n[1, 2, 1]\n[1, 3, 3, 1]\n[1, 4, 6, 4, 1]\n[1, 5, 10, 10, 5, 1]"
-  },
-  {
-    "objectID": "final_exam_prep/final_exam_w26/final_exam_w26.html",
-    "href": "final_exam_prep/final_exam_w26/final_exam_w26.html",
-    "title": "📝 Winter 2026",
-    "section": "",
-    "text": "Download the PDF containing this exam."
   }
 ]
