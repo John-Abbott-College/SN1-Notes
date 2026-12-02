@@ -859,6 +859,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </ul>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode cmd code-with-copy"><code class="sourceCode dosbat"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>!pip install matplotlib</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>Define all your functions <strong>above</strong> the <code>main()</code> in the <strong>same file</strong></p></li>
+<li><p>Include type hinting on all your functions, except if they do not return a value.</p></li>
 <li><p>Call them all within the <code>main()</code></p></li>
 <li><p>Do not rename the files, respect each function name and its parameter list</p></li>
 <li><p><span style="color: red;"> <strong>Do not remove the last two lines</strong> </span></p>
@@ -919,6 +920,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><code>element</code> which will be the symbol of an element (e.g.&nbsp;‘O’ for oxygen)</li>
 </ul>
 <p><strong>Returns: </strong> ionization energy from <code>ION_ENERGIES</code> for the specified element. If no energy is found for that element (e.g.&nbsp;if the element was not valid) then return <strong>None</strong>.</p>
+<p><span style="color: red;"><strong>Type hint your function definition</strong></span></p>
 <section id="test-your-function-in-main" class="level5">
 <h5 class="anchored" data-anchor-id="test-your-function-in-main">Test your function in <code>main()</code></h5>
 <p>In main(), use your function <code>ionization_energy()</code> to get the first ionization energy of iron (<code>'Fe'</code>) and print it with a label and units. You can choose how to label it.</p>
@@ -936,6 +938,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><code>element</code> which will be the symbol of an element (e.g.&nbsp;‘O’ for oxygen)</li>
 </ul>
 <p><strong>Returns:</strong> the element’s covalent radius from <code>RADII</code> for the specified element. If no radius is found for that element (e.g.&nbsp;if the element was not valid) then return <strong>None</strong>.</p>
+<p><span style="color: red;"><strong>Type hint your function definition</strong></span></p>
 <section id="test-your-function-in-main-1" class="level5">
 <h5 class="anchored" data-anchor-id="test-your-function-in-main-1">Test your function in <code>main()</code></h5>
 <p>In main(), use your function <code>radius()</code> to get the covalent radius of bromine (<code>'Br'</code>), and print it with a label and units. You can choose how to label it.</p>
@@ -953,6 +956,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><code>group</code> which will be a list of element symbols</li>
 </ul>
 <p><strong>Returns: </strong> the average first ionization energy of all symbols in the list. If the group is empty, then return <strong>None</strong>. You can assume that all symbols in the list are valid.</p>
+<p><span style="color: red;"><strong>Type hint your function definition</strong></span></p>
 <section id="test-your-function-in-main-2" class="level5">
 <h5 class="anchored" data-anchor-id="test-your-function-in-main-2">Test your function in <code>main()</code></h5>
 <p>In main(), use your function <code>group_energy()</code> with the list of elements of your choice. Make sure it’s correctly calculating the average.</p>
@@ -967,6 +971,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><strong>Returns: </strong> None</p>
 <p>This function must call your function <code>group_energy()</code> to get the average energy of the noble gases (<code>NOBLE_GASES</code>) printing the number with a label and units. You can choose how to label it.</p>
 <p>Repeat for the other groups: <code>ALKALI_METALS</code> and <code>HALOGENS</code>. For full marks, <strong>use a loop to call</strong> <code>group_energy()</code> three times instead of duplicating the code that calls it.</p>
+<p><strong>No need to type hint this function</strong></p>
 <blockquote class="blockquote">
 <p><strong>Hint</strong> You can create a “temporary” list just for the purpose of looping like this: for num in [1, 2, 3]: …do something with num here…</p>
 </blockquote>
@@ -986,6 +991,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h4 class="anchored" data-anchor-id="write-a-function-ungrouped_elements">Write a function <code>ungrouped_elements()</code></h4>
 <p><strong>Input parameters: </strong>None</p>
 <p><strong>Returns: </strong>a list of the symbols for elements that are <strong>not</strong> in any of the three groups (noble gases, alkali metals, halogens).</p>
+<p><span style="color: red;"><strong>Type hint your function definition</strong></span></p>
+<p>To the type hint for a list of strings is <code>list[str]</code></p>
 <section id="test-your-function-in-main-4" class="level5">
 <h5 class="anchored" data-anchor-id="test-your-function-in-main-4">Test your function in <code>main()</code></h5>
 <p>In the <code>main()</code> function, call your <code>ungrouped_elements()</code>. Store the returned list in the <code>main()</code> for use later and print it to validate your answer.</p>
@@ -1012,11 +1019,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><strong>Input parameters: </strong></p>
 <ul>
 <li><code>ungrouped</code>: this will receive the list you created in <code>ungrouped_elements()</code></li>
-<li><code>filename</code>: this is string specifying the name of the file under which the graph will be saved. Use <code>""energy_vs_radius.png"</code> as a default value.</li>
-<li><code>show_graph</code>: this is a Boolean which determines if the graph should be displayed on the screen.</li>
+<li><code>filename</code>: this is a string specifying the name of the file under which the graph will be saved. Use <code>"energy_vs_radius.png"</code> as a default value.</li>
+<li><code>show_graph</code>: this is a Boolean which determines if the graph should be displayed on the screen. Use <code>False</code> as a default value</li>
 </ul>
+<p>To use default parameters use an assignment (<code>=</code>) directly in the function definition:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> energy_vs_radius(ungrouped:<span class="bu">list</span>[<span class="bu">str</span>], filename:<span class="bu">str</span><span class="op">=</span><span class="st">"energy_vs_radius.png"</span>,show_graph:<span class="bu">bool</span><span class="op">=</span><span class="va">False</span>):</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>    </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><strong>Returns:</strong></p>
 <p>This function should not return anything.</p>
+<p><span style="color: red;"><strong>Type hint your function definition</strong></span></p>
 <p><strong>Task: </strong></p>
 <p>Now, you have four lists of elements (the three original ones, plus one you have created for the “ungrouped” which is passed as a parameter to this function).</p>
 <p>For each of the 4 groups you need to make lists to hold their energies and their radii. There are many ways to do this. You might choose to use <code>zip()</code> or <code>enumerate()</code>, or an indexed for loop. You might also want to use the <code>in</code> keyword as part of this.</p>
@@ -1025,18 +1036,32 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><p>Make four calls to <code>plt.scatter</code> with radii on the X axis and energies on the Y axis. Use different colours and labels for each group.</p></li>
 <li><p>Add a title, axis labels with units and a legend to your graph using: <code>plt.title, plt.xlabel, plt.ylabel and plt.legend</code></p></li>
 </ul>
-<p>See this reference page for help: https://www.w3schools.com/python/matplotlib_labels.asp</p>
+<p>See <a href="https://www.w3schools.com/python/matplotlib_labels.asp">this reference</a> page for help.</p>
 <ul>
 <li><p>At the end of energy_vs_radius(), add these lines to save the graph and optionally show it on the screen.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>plt.savefig(filename)</span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> show_graph:</span>
-<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>  plt.show()</span>
-<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>plt.close()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>plt.savefig(filename)</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> show_graph:</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>  plt.show()</span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>plt.close()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
 </ul>
-<p><strong>Test in main</strong></p>
+<section id="call-your-function-in-main" class="level5">
+<h5 class="anchored" data-anchor-id="call-your-function-in-main">Call your function in <code>main()</code></h5>
 <p>Add a call to <code>energy_vs_radius()</code> at the end of the <code>main()</code> function and provide it with the required parameters.</p>
+<p><strong>Note</strong>: Since the <code>filename</code> and <code>show_graph</code> have default values, you do not have to provide a value for them when calling the function. Here’s how to call this function without providing the <code>filename</code> nor <code>show_graph</code> :</p>
+<p><strong>Call it without displaying the graph</strong>: The graph will simply be saved in the folder where you saved the python file without popping up on the screen.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> main():</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>    <span class="co"># some code... </span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>    ungroup <span class="op">=</span> ungrouped_elements()</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>    energy_vs_radius(ungroup)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>Call it while display the graph</strong>: the graph will pop open on the screen <strong>and</strong> be saved in the same folder.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> main():</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>    <span class="co"># some code... </span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>    ungroup <span class="op">=</span> ungrouped_elements()</span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>    energy_vs_radius(ungroup, show_graph<span class="op">=</span><span class="va">False</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 
 <script type="ojs-module-contents">
@@ -1053,6 +1078,7 @@ eyJjb250ZW50cyI6W119
 <script type="vfs-file">
 W10=
 </script>
+</section>
 </section>
 </section>
 </section>
