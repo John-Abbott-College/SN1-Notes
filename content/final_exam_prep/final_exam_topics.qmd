@@ -121,8 +121,8 @@ These topics are **not included** in the final. You can safely skip studying the
 - Looping over characters in a string
 - Slicing a list or string to make a sublist or substring
 - Turtle Graphics
-- Numpy 
-- Matplotlib 
+- Creating plots or scatters with Matplotlib
+- Styling graphs  
 - CSV Files/ Text files
 - Numpy fitting polynomial functions
 - Files & Folders
