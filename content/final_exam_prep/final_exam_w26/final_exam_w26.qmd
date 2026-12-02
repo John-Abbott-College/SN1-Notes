@@ -1,12 +1,33 @@
 ---
 title: "📝 Winter 2026"
+sidebar: false
+toc: false
+page-layout: custom
 editor:
   render-on-save: true
 ---
+<style>
+  html, body {
+    overflow-x: hidden;
+  }
+  .pdf-container {
+    width: 100%;
+    height: calc(100vh - 3.5rem);
+  }
+  .pdf-container object,
+  .pdf-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+  }
+</style>
 
+<div class="pdf-container">
+  <object data="../../files/final-exam-w26.pdf#zoom=page-width#view=FitH" type="application/pdf">
+    <p><a href="../../files/final-exam-w26.pdf">Download the PDF</a> containing this exam.</p>
+  </object>
+</div>
 
-<object data="../../files/final-exam-w26.pdf" type="application/pdf" width="100%" height="1000px">
-  <p><a href="../../files/final-exam-w26.pdf">Download the PDF</a> containing this exam.</p>
-</object>
 
 
