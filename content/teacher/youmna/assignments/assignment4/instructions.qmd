@@ -45,11 +45,13 @@ In this assignment you will practice using *parallel* (sometimes called *paired*
 
 4.  Define all your functions **above** the `main()` in the **same file**
 
-5. Call them all within the `main()`
+5. Include type hinting on all your functions, except if they do not return a value.
 
-6. Do not rename the files, respect each function name and its parameter list
+6. Call them all within the `main()`
 
-7. <span style="color: red;"> **Do not remove the last two lines** </span>
+7. Do not rename the files, respect each function name and its parameter list
+
+8. <span style="color: red;"> **Do not remove the last two lines** </span>
 
    ```python
    if __name__ =='__main__':
@@ -105,6 +107,8 @@ For some parts of this assignment you will need to find information in one list 
 
 **Returns: ** ionization energy from `ION_ENERGIES` for the specified element. If no energy is found for that element (e.g. if the element was not valid) then return **None**.
 
+<span style="color: red;">**Type hint your function definition**</span>
+
 ##### Test your function in `main()`
 
 In main(), use your function `ionization_energy()` to get the first ionization energy of iron (`'Fe'`) and print it with a label and units. You can choose how to label it.
@@ -129,6 +133,8 @@ In main(), use your function `ionization_energy()` to get the first ionization e
 
 **Returns:** the element's covalent radius from `RADII` for the specified element. If no radius is found for that element (e.g. if the element was not valid) then return **None**.
 
+<span style="color: red;">**Type hint your function definition**</span>
+
 ##### Test your function in `main()`
 
 In main(), use your function `radius()` to get the covalent radius of bromine (`'Br'`), and print it with a label and units. You can choose how to label it.
@@ -151,6 +157,8 @@ In main(), use your function `radius()` to get the covalent radius of bromine (`
 
 **Returns: ** the average first ionization energy of all symbols in the list. If the group is empty, then return **None**. You can assume that all symbols in the list are valid.
 
+<span style="color: red;">**Type hint your function definition**</span>
+
 ##### Test your function in `main()`
 
 In main(), use your function `group_energy()` with the list of elements of your choice. Make sure it's correctly calculating  the average. 
@@ -168,6 +176,8 @@ In main(), use your function `group_energy()` with the list of elements of your 
 This function must call your function `group_energy()` to get the average energy of the noble gases (`NOBLE_GASES`) printing the number with a label and units. You can choose how to label it.
 
 Repeat for the other groups: `ALKALI_METALS` and `HALOGENS`. For full marks, **use a loop to call** `group_energy()` three times instead of duplicating the code that calls it.
+
+**No need to type hint this function**
 
 > **Hint**
 > You can create a "temporary" list just for the purpose of looping like this:
@@ -195,6 +205,10 @@ Halogens ionization energy: 13.16 eV
 **Input parameters: **None
 
 **Returns: **a list of the symbols for elements that are **not** in any of the three groups (noble gases, alkali metals, halogens).
+
+<span style="color: red;">**Type hint your function definition**</span>
+
+To the type hint for a list of strings is `list[str]`
 
 ##### Test your function in `main()`
 
@@ -237,14 +251,23 @@ Create a function named `energy_vs_radius()` that takes:
 **Input parameters: **
 
 - `ungrouped`: this will receive the list you created in `ungrouped_elements()`
-- `filename`: this is string specifying the name of the file under which the graph will be saved. Use `""energy_vs_radius.png"` as a default value.
-- `show_graph`: this is a Boolean which determines if the graph should be displayed on the screen. 
+- `filename`: this is a string specifying the name of the file under which the graph will be saved. Use `"energy_vs_radius.png"` as a default value.
+- `show_graph`: this is a Boolean which determines if the graph should be displayed on the screen. Use `False` as a default value
+
+To use default parameters use an assignment (`=`) directly in the function definition:
+```python
+def energy_vs_radius(ungrouped:list[str], filename:str="energy_vs_radius.png",show_graph:bool=False):
+    
+```
 
 **Returns:**
 
 This function should not return anything. 
 
+<span style="color: red;">**Type hint your function definition**</span>
+
 **Task: **
+
 
 Now, you have four lists of elements (the three original ones, plus one you have created for the "ungrouped" which is passed as a parameter to this function).
 
@@ -258,7 +281,7 @@ Once you've made the two lists for a group, add a call like:
 - Add a title, axis labels with units and a legend to your graph using:
   `plt.title, plt.xlabel, plt.ylabel and plt.legend`
 
-See this reference page for help: https://www.w3schools.com/python/matplotlib_labels.asp
+See [this reference](https://www.w3schools.com/python/matplotlib_labels.asp) page for help.
 
 - At the end of energy_vs_radius(), add these lines to save the graph and optionally show it on the screen.
 
@@ -271,8 +294,32 @@ See this reference page for help: https://www.w3schools.com/python/matplotlib_la
   plt.close()
   ```
 
+
   
 
-**Test in main**
+##### Call your function in `main()`
 
 Add a call to `energy_vs_radius()` at the end of the `main()` function and provide it with the required parameters. 
+
+**Note**: Since the `filename` and `show_graph` have default values, you do not have to provide a value for them when calling 
+the function. Here's how to call this function without providing the `filename` nor `show_graph` : 
+
+**Call it without displaying the graph**: The graph will simply be saved in the folder where you saved the python file without popping up on the screen.
+
+```python
+def main():
+    # some code... 
+    
+    ungroup = ungrouped_elements()
+    energy_vs_radius(ungroup)
+```
+
+**Call it while display the graph**: the graph will pop open on the screen **and** be saved in the same folder. 
+
+```python
+def main():
+    # some code... 
+    
+    ungroup = ungrouped_elements()
+    energy_vs_radius(ungroup, show_graph=False)
+```
