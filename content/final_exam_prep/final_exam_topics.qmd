@@ -87,9 +87,6 @@ These topics should be thoroughly studied.
 - Loop over paired lists 
 
 
-## Plotting 
-- Plot a line plot or scatter plot of a list versus another list (without styling the graph)
-
 # 🟠 Optional topics
 These topics could be helpful for some questions. You may optionally use them but there's a way to solve all problems without having to use them.
 
@@ -115,11 +112,6 @@ The following topics are not mandatory but may be helpful for some questions.
 - Loop over paired lists with `zip()`
 
 
-## Numpy
-
-- Use `np.array()` instead of lists to apply a formula to a list of numbers
-- Use `np.linspace()` to create an array of numbers from start to stop with a fractional step
-
 # ⚪ Not on the Final 
 These topics are **not included** in the final. You can safely skip studying them:
 
@@ -129,6 +121,8 @@ These topics are **not included** in the final. You can safely skip studying the
 - Looping over characters in a string
 - Slicing a list or string to make a sublist or substring
 - Turtle Graphics
+- Numpy 
+- Matplotlib 
 - CSV Files/ Text files
 - Numpy fitting polynomial functions
 - Files & Folders
