@@ -291,13 +291,12 @@ target_destination = input("Where would you like to travel? ")
 
 if target_destination not in destinations:
     print("Destination not found")
-    return  #No need to keep looking
-
-  # search for the destination
-for dest, price in zip(destinations, tickets):
-    if dest == target_destination:
-        print(f"Found it! The ticket price for {dest} is {price:.2f}$ ")
-        break 
+else:
+    # search for the destination
+    for dest, price in zip(destinations, tickets):
+        if dest == target_destination:
+            print(f"Found it! The ticket price for {dest} is {price:.2f}$ ")
+            break 
 ```
 :::
 
