@@ -116,8 +116,8 @@ The following topics are not mandatory but may be helpful for some questions.
 These topics are **not included** in the final. You can safely skip studying them:
 
 - The `input()` function
-- String operations (`.replace()`, `.split()`, fstring formatting)
-- Tpe hinting on a function signature or variable definition
+- String operations (`.replace()`, `.split()`, f-string formatting beyond float precision)
+- Type hinting on a function signature or variable definition
 - Looping over characters in a string
 - Slicing a list or string to make a sublist or substring
 - Turtle Graphics
@@ -128,5 +128,5 @@ These topics are **not included** in the final. You can safely skip studying the
 - Files & Folders
 - Setting up Thonny, debuging tools
 - Installing packages
-- Use `np.array()` instead of lists to apply a formula to a list of numbers
-- Use `np.linspace()` to create an array of numbers from start to stop with a fractional step
+- Using `np.array()` instead of lists to apply a formula to a list of numbers
+- Using `np.linspace()` to create an array of numbers from start to stop with a fractional step
