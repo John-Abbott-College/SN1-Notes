@@ -24,6 +24,8 @@ website:
           href: final_exam_prep/final_exam_index.qmd
         - text: "Reference sheet"
           href: final_exam_prep/reference_sheet/reference_sheet.qmd
+        - text: "Tips for coding questions"
+          href: final_exam_prep/problem_solving.qmd
       - text: "Turtle Graphics"
         menu:
           - topics/10_turtle/01_turtle_graphics/01_turtle_graphics.qmd
@@ -38,7 +40,7 @@ website:
     - section: Objectives
       contents:
       - topics/01_objectives/01_course_goals/01_course_goals.qmd
-      - topics/01_objectives/02_probelm_solving/02_probelm_solving.qmd
+      - topics/01_objectives/02_problem_solving/02_problem_solving.qmd
       
 
     - section: Introduction
