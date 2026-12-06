@@ -1,0 +1,14 @@
+---
+title: "Drop-in/tutorial for Exam"
+editor:
+  render-on-save: true
+---
+
+If you would like to attend a drop-in session to prepare for the exam, please indicate your preferred time slot using this form:
+
+[https://forms.cloud.microsoft/r/9zpfaWg6Jk](https://forms.cloud.microsoft/r/9zpfaWg6Jk){target="_blank" rel="noopener noreferrer"}
+
+so we can select one(s) which fit for most students. This is open to all Programming In Science students, it is TBD which teacher(s) will be present.
+
+This requires you to log in so only John Abbott students can vote. This form not anonymous.
+
