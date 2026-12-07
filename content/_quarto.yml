@@ -26,6 +26,8 @@ website:
           href: final_exam_prep/reference_sheet/reference_sheet.qmd
         - text: "Tips for coding questions"
           href: final_exam_prep/problem_solving.qmd
+        - text: "Practice Loops & Lists"
+          href: final_exam_prep/loops_prep.qmd
       - text: "Turtle Graphics"
         menu:
           - topics/10_turtle/01_turtle_graphics/01_turtle_graphics.qmd

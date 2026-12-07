@@ -1,0 +1,6 @@
+---
+title: "Practice Loops & Lists"
+listing:
+  contents: list_loops
+  type: table
+---
