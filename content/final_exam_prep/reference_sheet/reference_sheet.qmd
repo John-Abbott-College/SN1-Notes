@@ -4,6 +4,6 @@ editor:
   render-on-save: true
 ---
 
-The following reference sheet will be available for you to use during your examination:
+A sheet very similar to the following reference sheet will be available for you to use during your examination:
 
-[Download the PDF](reference_sheet_w26.pdf){target="_blank"}  containing the reference sheet.
+[Download the PDF](reference_sheet_f26.pdf){target="_blank"}  containing the reference sheet.
