@@ -45,7 +45,7 @@ These topics should be thoroughly studied.
 ## Conditions
 - Use `if` statements 
 - Use `if/elif/else` statements
-- Nested consitional statements
+- Nested conditional statements
 
 ## Loops
 - Use a `for` loop with `range()`
