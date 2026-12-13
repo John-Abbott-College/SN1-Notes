@@ -1,0 +1,309 @@
+---
+title: "📝 Fall 2024 - Solution"
+---
+# 1. Tracing 
+
+```cmd
+0, 3, 3
+-1, 3, -1
+-1, 10, 7
+-2, 10, -2
+-2, 18, 8
+```
+
+
+
+# 2. Powers of 2
+
+**Possible solution 1**
+
+```python
+for i in range(101):
+    print(f"2^{i}=", 2**i)
+```
+
+**Possible solution 2**
+
+```python
+power = 1
+for i in range(101):
+  print(f"2^{i}=", power)
+  power *= 2  
+```
+
+**Possible solution 3**
+
+```python
+exponent = 0
+while exponent <= 100:
+  print(f"2^{exponent}=", 2**exponent)
+  exponent += 1
+```
+
+
+
+# 3. Pasta
+
+**Solution explanation:**
+- Initialize a count to 0
+- Visit all the noodles (for loop)
+  - For each, check if length is shorter than 15
+    - Increment counter
+- If the count of bad noodles is greater than half the total count of noodles:
+  - Print NO!
+- Otherwise:
+  - Print "APPROVED!"
+
+**Possible solution**: 
+
+- Using an `int` counter 
+
+```python
+pastas = [20, 28,26,5,29,30]
+bad_count = 0
+for pasta in pastas:
+    if pasta < 15:
+        bad_count+=1
+if bad_count >= len(pastas)/2:
+    print("NO!")
+else:
+    print("APPROVED")
+```
+
+**Possible solution**
+
+- Using another list
+
+```python
+pastas = [20, 28,26,5,29,30]
+bad_pasta = []
+for pasta in pastas:
+    if pasta < 15:
+        bad_pasta.append(pasta)
+if len(bad_pasta) >= len(pastas)/2:
+    print("NO!")
+else:
+    print("APPROVED")
+```
+
+# 4. Barnacles
+
+**Solution Explanation:**
+
+- Initialize an empty list
+- For each barnacle count in the list of barnacles:
+  - Calculate the absolute value of `barnacle-average`, using the `abs()` function. This is a bult-in python function. 
+  - If this value is smaller or equal than `sigma`
+    - Add this data to the new list
+- Return the list
+
+**Possible solution:** (could also use `for i in range(len(...)))`)
+
+```python
+import statistics 
+def clean_data(barnacles):
+  sigma = statistics.stdev(barnacles)
+  average = sum(barnacles)/len(barnacles)
+  
+  good_data = []
+  for b_count in barnacles:
+    if abs(b_count-average) <= sigma:
+        good_data.append(b_count)
+	
+  return good_data
+```
+
+# 5. Inputs
+
+There's many possible answers!
+
+- `a` has to be either  `6` or  `10` 
+
+- `b` has to be greater than `0` but smaller than `a-3` (since it's going to be increased by `3`). So anything from `1` to `a-2` could work.
+
+- `c` has to be `2*a + 1`, so it could be 2\*6 + 1 =13 , or 2\*10 +1 =21
+
+  **Possible answers** 
+
+  ```cmd
+  a = 6, b = 1, c = 13
+  a = 6, b = 2, c = 13
+  a = 10, b = 1, c = 21 
+  a = 10, b = 4, c = 21 
+  a = 10, b = 6, c = 21 
+  ```
+
+  
+
+# 6. Helium Ballons
+
+**Explanation:**
+
+- You're given 3 paired lists 
+- Visit the values within the 3 lists with the method of you choice
+- For each combination of `pressure`, `height` and `temperature` 
+  - Print the height and volume of the balloon 
+  - Calculate the volume using the formula provided
+  - If the volume exceeds (greater than 15)
+    - Print "Balloon burst"
+    - Stop the loop!
+
+**Possible solution**
+
+```python
+MAX_BALLOON_SIZE=15.0
+
+pressures = [ 100000.0, 78456.3, 60835.1, 46565.2, 35135.5, 26091.8, 19032.8 ]
+heights = [ 0.0, 2000.0, 4000.0, 6000.0, 8000.0, 10000.0, 12000.0 ]
+temps = [ 300.0, 287.0, 274.0, 261.0, 248.0, 235.0, 222.0 ]
+
+n = 42
+R = 8.31
+
+print(f"Height (m)  Balloon Volume (m^3)")
+for p,h,t in zip(pressures,heights,temps):
+    v = n*R*t/p
+    print(f" {h:.1f} {v:.1f}")
+    if v > MAX_BALLOON_SIZE:
+        print(f"Balloon burst")
+        break
+```
+
+
+
+Note: You're allowed to use really short variable names for temporary variables like the loop's `p`,`h`,`t` to save time writing the test.
+
+# 7. Math Functions
+
+```python
+import math
+def function1(a,b,c):
+    num = -b + math.sqrt(b**2 - 4*a*c)
+    deno = 2*a
+    return num/deno
+
+def function2(x):
+    return 1/(x**2 +1)
+
+def function3(v_i, v_f, t):
+    return (v_i + v_f)*t/2
+
+def function4(omega, t, phase):
+    return math.sin(omega*t + phase)
+```
+
+
+
+# 8. Windows
+
+**Note:** You can't assume that `(x1,y1)` is the bottom-left corner and `(x2,y2)` is the top-right corner. This is why the `abs()` function is used to find the absolute value of `x2-x1` and `y2-y1`. Alternatively you may use conditional statements or `min()` and `max()`:
+
+**Possible solution**
+
+```python
+def rect_area(x1,y1,x2,y2):
+  if x1 < x2:
+    delta_x = x1 - x2
+  else:
+  	delta_x = x2 - x1
+  
+  if y1 < y2:
+    delta_y = y1 - y2
+  else:
+    delta_y = y2 - y1
+    
+  return delta_x * delta_y
+```
+
+**Possible solution**
+
+```python
+def rect_area(x1,y1,x2,y2):
+  delta_x = abs(x2 - x1)
+  delta_y  = abs(y2 - y1)
+  return delta_x * delta_y
+```
+
+**Possible solution**
+
+```python
+def rect_area(x1,y1, x2,y):
+  left= min(x1,x2)
+  right = max(x1,x2)
+  bottom = min(y1,y2)
+  top = max(y1,y2)
+  
+  detla_x = left - right
+  delta_y = top - bottom 
+  
+  return detla_x * delta_y
+```
+
+
+
+**Function call**
+
+```python
+def main():
+  wall = rect_area(0,0,12,11)
+  window1 = rect_area(1,10,8,11)
+  window2 = rect_area(1,4,7,6)
+	
+	answer = wall - window1 - window2
+  print(f"Area: {answer} m^2")
+```
+
+
+
+# 9. Cars
+
+
+
+**Possible answer**
+
+```python
+e_car = float(input("Enter e_car"))
+gas_car = float(input("Enter gas_car"))
+recharge_cost = float(input("Enter recharge_cost"))
+refuel_cost = float(input("Enter refuel cost"))
+
+delta_purchase = abs(e_car - gas_car)
+print("Purchase price difference: ", delta_purchase)
+delta_cost = abs(recharge_cost-refuel_cost)
+print("Years to repay: ",delta_cost )
+print("Years to repay: ", math.ceil(delta_purchase/delta_cost))
+```
+
+
+
+**Possibel answer**
+
+```python
+e_car = float(input("Enter e_car"))
+gas_car = float(input("Enter gas_car"))
+recharge_cost = float(input("Enter recharge_cost"))
+refuel_cost = float(input("Enter refuel cost"))
+price_difference = abs(e_car - gas_car)
+print("Purchase price difference: ", price_difference)
+delta_cost = abs(recharge_cost - refuel_cost)
+
+repay_year = -1
+savings = 0
+for year in range(1,1000):
+    savings += delta_cost
+    if savings >= price_difference:
+        repay_year = year
+        break
+print("It would take:", repay_year)
+```
+**Note**: The `input()` function is not on the Fall 2026 Final. You may simply replace those lines with 
+fixed values as such:
+
+
+```python
+e_car = 78_000
+gas_car = 32_000
+recharge_cost = 500
+refuel_cost = 2_500
+
+```
