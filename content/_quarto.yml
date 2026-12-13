@@ -16,8 +16,6 @@ website:
           href: syllabus/Keith/Keith.qmd          
       - text: Final Exam
         menu:
-        - text: "Drop-in session(s)"
-          href: final_exam_prep/drop_in.qmd
         - text: "List of topics Fall 2026"
           href: final_exam_prep/final_exam_topics.qmd
         - text: "Previous Years Exams"
@@ -28,6 +26,8 @@ website:
           href: final_exam_prep/problem_solving.qmd
         - text: "Practice Loops & Lists"
           href: final_exam_prep/loops_prep.qmd
+        - text: "Drop-in session(s)"
+          href: final_exam_prep/drop_in.qmd
       - text: "Turtle Graphics"
         menu:
           - topics/10_turtle/01_turtle_graphics/01_turtle_graphics.qmd
