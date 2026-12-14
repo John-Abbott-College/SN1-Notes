@@ -2,7 +2,8 @@
 # Review/Prep
 
 [Midterm Prep](../../teacher/keith/prep/midterm/midterm-review-keith.qmd)  
-[Final Prep](../../teacher/keith/prep/final/final-review.qmd)  
+
+For Final Exam prep, all material is under the Final Exam link at the top of this page 👆
 
 ### Lists
 [Exercises 1](../../teacher/keith/exercises/lists.qmd)  
