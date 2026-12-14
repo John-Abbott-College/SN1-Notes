@@ -67,7 +67,7 @@ while x <= 100:
     x += 0.1
 ```
 
-**Possible soluton** `numpy`
+**Possible solution**: using `numpy`
 
 ```python
 import numpy as np 
@@ -84,21 +84,21 @@ x_arr = np.linspace(0, 100, num=N)
 y_values = []
 
 for x in x_values: 
-    y = (3**x**2+x)/(x**2 +2)
+    y = (3*x**3 + x)/(x**2 + 2)
     y_values.append(y)
 ```
 
-**Possible solutions**: using `numpy`
+**Possible solution**: using `numpy`
 
 ```python
 # Using x_arr defined previously 
-y_arr = (3*x_arr**2 + x_arr)/(x_arr**2 + 2)
+y_arr = (3*x_arr**3 + x_arr)/(x_arr**2 + 2)
 
 ```
 
 # 4. Disk Volumes
 
-**Note:** There was an error in this question. The expected output of the of the example given `total_volume = disk_volume(1.5, [1,2,3])` should be as shown below: 
+**Note:** There was a mistake in this question. The expected output of the example given `total_volume = disk_volume(1.5, [1,2,3])` should be as shown below: 
 
 ```{python}
 import math 
@@ -176,7 +176,7 @@ print(total)
 ## 7.A 
 
 ```python
-result = foo(7,9) #<--- input args should numbers
+result = foo(7,9) #<--- input args should be numbers
 ```
 
 ## 7.B 
@@ -205,7 +205,7 @@ def find_dosage(weight):
   elif weight < 90: #<--- fix, make sure mutually exclusive
     dosage = 0.5
   else:
-		dosage = 1
+    dosage = 1
     
   return dosage
 ```
@@ -217,7 +217,7 @@ def make_repeated_list(base, n):
   result = []
   for i in range(n):
     result.append(base)
- 	
+
   return result     # <--- fix: make sure list is returned
 ```
 
@@ -238,12 +238,13 @@ def calc_distance(a,v_i, t):
 ## 8.B 
 
 ```python
-t = 120
-a = 10
-v_i = 0
+t = 120            # in s
+a = 10             # in m/s2
+v_i = 0            # in m/s
+nasa_min = 1000    # in m
 
-d= calc_distance(t,a,v_i)
-nasa_min = 1000
+
+d = calc_distance(a, v_i, t) 
 
 if d >= nasa_min:
     print("Yey! :)")
@@ -319,8 +320,8 @@ with open("dataset_pets.csv", 'r') as file:
 
         names.append(line[0])
         types.append(line[1])
-        ages.append(float(line[2])
-        weights.append(float(line[3])
+        ages.append(float(line[2]))
+        weights.append(float(line[3]))
         vaccines.append(line[5])
 ``` 
 
@@ -334,7 +335,7 @@ for a_type, age, vaccine in zip(types, ages, vaccines):
     dog_ages.append(age)
     
     if vaccine not in dog_vaccines:
-      dog_vaccines.append(vacine)
+      dog_vaccines.append(vaccine)
 
 count_dogs = len(dog_ages)
 avg_dog_age = sum(dog_ages)/count_dogs
@@ -348,18 +349,18 @@ avg_dog_age = sum(dog_ages)/count_dogs
 - There are many possible answers for this question 
 - The idea is to loop over the characters in the full dna sequence 
 
-**Possible solution**: using `range()` and the `[]` to compare every char and it's 5 following neighbours to the TATA sequence.
+**Possible solution**: using `range()` and the `[]` to compare every char and its 5 following neighbours to the TATA sequence.
 
 ```python
 def has_tata(dna:list[str])-> bool:
-	target = ['T', 'A', 'T', 'A','A','A']
+  target = ['T', 'A', 'T', 'A','A','A']
   for i in range(0,len(dna)-6 +1): # +1 avoids index out of range (this was hard to figure out)
-    if dna[i]== target[0] and 
-    dna[i+1]== target[1] and 
-    dna[i+2]== target[2] and 
-    dna[i+3]== target[3] and 
-    dna[i+4]== target[4] and 
-    dna[i+5]== target[5] :
+    if (dna[i]== target[0] and 
+        dna[i+1]== target[1] and 
+        dna[i+2]== target[2] and 
+        dna[i+3]== target[3] and 
+        dna[i+4]== target[4] and 
+        dna[i+5]== target[5]):
       return True
   return False
 
@@ -400,7 +401,7 @@ def has_tata(dna):
 def has_tata(dna_sequence):
     target = ['T', 'A', 'T', 'A','A','A']
 
-    match_count = 0
+    count = 0
     for char in dna_sequence:
         if char == target[count]:
             if count == len(target) - 1:
@@ -412,7 +413,7 @@ def has_tata(dna_sequence):
     return False
 ```
 
-**Possible solution**: but requires the method `join()` which we aren't covered in this course. The idea is to convert the entire dna sequence to a string and the TATA sequence to a string. Then use the `in` operator which can easily check if a substring exists in a larger string. 
+**Possible solution**: but requires the method `join()` which we haven't covered in this course. The idea is to convert the entire dna sequence to a string and the TATA sequence to a string. Then use the `in` operator which can easily check if a substring exists in a larger string. 
 
 ```python
 def has_tata(dna: list[str]) -> bool:
