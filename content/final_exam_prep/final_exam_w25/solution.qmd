@@ -72,7 +72,7 @@ def length(values):
 
 ```python
 def f(x):
-	if x < -1: 
+  if x < -1: 
     return (-x-1)
   elif x <= 2:  #feel free to break down long equations
     term1 = 2*x**3
@@ -89,19 +89,19 @@ def f(x):
 
 # 5. Target value
 
-**Explanation - solution: **
+**Explanation - solution:**
 
 - Initialize a new list
 - Visit all the values
   - For each value, check if it's within $+/-$ 3 units from the target $t$. (This means it should be in the range $[t-3,t+3]$)
-  - If it's the case, add it to the list 
-- return the list.
+  - If so, add it to the list
+- Return the list.
 
 **Possible solution:**
 
 ```python
 def filter_list(values, target_value):
-	new_list = []
+  new_list = []
   for value in values:
     if target_value-3 <= value <= target_value + 3:
       new_list.append(value)
@@ -114,7 +114,7 @@ def filter_list(values, target_value):
 
 ```python
 def filter_list(values, target_value):
-	new_list = []
+  new_list = []
   for value in values:
     if abs(value-target_value)<= 3:
       new_list.append(value)
@@ -128,10 +128,10 @@ def filter_list(values, target_value):
 **Explanation - how to solve it:**
 
 - These are paired lists! 
-- The first element `i =0` is a Wednesday
-- All future wednesdays happen every `7` indices. In other words, every `i` that is a multiple of `7` is a Wednesday `(i%7 == 0)`
+- The first element `i = 0` is a Wednesday
+- All future Wednesdays happen every `7` indices. In other words, every `i` that is a multiple of `7` is a Wednesday `(i%7 == 0)`
 
-**Possoble solution:**
+**Possible solution:**
 
 - You may use `%` to filter out the day of the week
   - `i%7 == 0` → Wednesday
@@ -153,24 +153,24 @@ for i in range(len(days)):
 
 ```python
 day_number = 0 
-for month, day in zip(month,days):
+for month, day in zip(months, days):
     if day_number % 7 == 2:
-    	if day==13:
-        print(f"{month} {day} wooo, Friday the 13th")
-    	else:
-        print(f"{month} {day}")
+        if day==13:
+            print(f"{month} {day} wooo, Friday the 13th")
+        else:
+            print(f"{month} {day}")
     
     day_number += 1
 ```
 
 
 
-**Possible solution**
+**Possible solution:**
 
-- Alternatively, you may use `range()` with, start at `2` (Friday) with steps of 7.
+- Alternatively, you may use `range()` starting at `2` (Friday) with a step of `7`.
 
 ```python
-# Looping over fridays only
+# Looping over Fridays only
 for i in range(2,len(days), 7): 
     day = days[i]
     month = months[i]
@@ -184,7 +184,7 @@ for i in range(2,len(days), 7):
 
 # 7. Mind Game
 
-**Possible solution:** Using zip
+**Possible solution:** Using `zip()`
 
 ```python
 def process_guess(secret, guess):
@@ -192,20 +192,20 @@ def process_guess(secret, guess):
     for s,g in zip(secret, guess):
         if s == g:
             clues.append(0)
-        elif s in g:
+        elif s in guess:
             clues.append(2)
         else:
             clues.append(3)
     return clues
 ```
 
-**Possible solution: **Using for i in range
+**Possible solution:** Using `for i in range()`
 
 ```python
 def process_guess(secret, guess):  
   clues = [0,0,0,0]
   
-  if len(secret) != 4 or len(guess) !=4:
+  if len(secret) != 4 or len(guess) !=4: # optional
     print("Error!")
     return []
   
@@ -216,7 +216,7 @@ def process_guess(secret, guess):
         clues[i] = 2
     else:
         clues[i] = 4
-    return clues
+  return clues
 ```
 
 
@@ -227,7 +227,7 @@ def process_guess(secret, guess):
 usage=800
 cost_install = float(input("Cost in $:"))
 maint = float(input("Yearly maintenance cost in $: "))
-price_elec = float(input("Electricity in $/Kwh: "))
+price_elec = float(input("Electricity in $/kWh: "))
 increase = float(input("Increase of elec in %: "))
 
 savings = 0.0
@@ -238,7 +238,7 @@ for _ in range(100):
     savings += net_savings
     print(f"Year:{year} Net savings {net_savings:.2f}$ Cumulative savings: {savings:.2f} $")
     if savings>=cost_install:
-        print("Saving making up original cost")
+        print("Savings have made up the original cost")
         break
     price_elec *= (1 + increase / 100)
     year+=1
@@ -263,12 +263,15 @@ def is_good(depths):
 
 # 10. Time is running out
 
-- There's many ways of solving this problem.
+- There are many ways of solving this problem.
 
-**Possible solution: using while loop**
+**Possible solution:** Using a `while` loop
 
 ```python
 def count_down():
+  hours = 1
+  minutes = 0
+  seconds = 0
   remain_sec = hours*60*60 + minutes*60 + seconds
 
   while remain_sec > 0:
@@ -278,10 +281,10 @@ def count_down():
       print(f"{h}:{m}:{s}")
 
       remain_sec -= 1
- print("💥 BOOM 💥")
+  print("💥 BOOM 💥")
 ```
 
-**Possible solution:** using for loop with conditionals 
+**Possible solution:** Using a `for` loop with conditionals
 
 ```python
 def count_down():
@@ -301,26 +304,26 @@ def count_down():
           seconds = 59
       else:
           seconds -= 1
-   print("💥 BOOM 💥")
+  print("💥 BOOM 💥")
 ```
 
 
 
-- Using `range()` in count down required negative step `-1`
+- Using `range()` in count down requires a negative step `-1`
   - `range(start, stop, -1)`
-  - to include `0` , `stop` must be set to a value passed `0` (in the negative direction)
+  - to include `0`, `stop` must be set to a value past `0` (in the negative direction)
   - `range(start, -1, -1)` ensures we stop at 0
 
 
 
-**Possible solution:** Using for loops and %, //
+**Possible solution:** Using a `for` loop with `%` and `//`
 
 ```python
 def count_down():
   hours = 1
   minutes = 0
   seconds = 0
-	total_s = hours*60*60 + minutes*60 + seconds
+  total_s = hours*60*60 + minutes*60 + seconds
 
   for current_s in range(total_s, -1,-1):
       h = current_s // 3600
@@ -328,12 +331,12 @@ def count_down():
       s = (current_s % 3600)%60
       print(f"{h}:{m}:{s}")
       
-	 print("💥 BOOM 💥")
+  print("💥 BOOM 💥")
 ```
 
 
 
-**Possible solution**: Using nested loops
+**Possible solution:** Using nested loops
 
 ```python
 def count_down():
@@ -343,9 +346,9 @@ def count_down():
   for hour in range(hours,-1,-1):
     for minute in range(minutes,-1,-1):
       for second in range(seconds,-1,-1):
-        print(f"{hour}: {minute}: {second})
+        print(f"{hour}: {minute}: {second}")
       seconds = 59 # reset for next minute
-    minutes = 59 # reset for next second
+    minutes = 59 # reset for next hour
               
   print("💥 BOOM 💥")
 ```
@@ -356,15 +359,15 @@ def count_down():
 
 # 11. Pascal's Triangle
 
-**Explanation: **
+**Explanation:**
 
-- It sounds complicated by really it's about using indices right
+- It sounds complicated, but really it's about using indices correctly
 - Every "next row" has the length of the `row` + 1
 - Initialize the `next_row` list with `[1]`
-- Loop over all the **indices** from the `row` list (stop `1`  before last )
-  - Add the current item (at index`i`)  and the following one (at index `i+1`)
+- Loop over all the **indices** from the `row` list (stopping `1` before the last)
+  - Add the current item (at index `i`) and the following one (at index `i+1`)
   - Add the result to the `next_row` list.
-- Add the `1` in to complete the `next_row`
+- Append `1` to complete the `next_row`
 - Return the list
 
 **Possible solution:** Using a `for` loop
