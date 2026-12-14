@@ -5,6 +5,7 @@ listing:
     fields: [title, subtitle]
     sort: false
     contents:
+    - final_exam_w26/solution.qmd
     - final_exam_w26/final_exam_w26.qmd
     - final_exam_w25/solution.qmd
     - final_exam_w25/final_exam_w25.qmd

@@ -1,0 +1,425 @@
+---
+title: "📝 Winter 2026-Solution"
+editor:
+  render-on-save: true
+---
+
+# 1. Mystery Function 
+
+## 1.A 
+
+**D.**
+
+## 1.B 
+
+**D**
+
+# 2. Graphing
+
+| Program | Graph|
+|:--------|:-----|
+|    1    |  C   |
+|    2    |  A   |
+|    3    |  D   |
+|    4    |  B   |
+
+
+# 3. Every x has a y 
+
+## 3.A 
+
+**Possible solution**: Using a variable `x` which gets incremented by the loop
+
+```python
+N = 1001
+x_values = []
+
+x = 0.0 
+for i in range(N):
+    x_values.append(x)
+    x += 0.1
+```
+
+**Possible solution**: Using the for loop's control variable `i`
+- i goes from (0,1,2, ....., 1000)
+- x must go from (0, 0.1, 0.2, ....., 100)
+- we can establish this relationship between `i` and `x`: `x = i/ 10`
+
+```python
+N = 1001
+x_values = []
+for i in range(N):
+    x = i/10
+    x_values.append(x)
+
+```
+
+**Possible solution**: while loop
+
+```python
+N = 1001
+x_values = []
+
+x = 0.0
+
+while x <= 100:
+    x_values.append(x)
+    x += 0.1
+```
+
+**Possible soluton** `numpy`
+
+```python
+import numpy as np 
+N = 1001
+x_arr = np.linspace(0, 100, num=N)
+
+```
+
+## 3.B 
+
+**Possible solution**:
+
+```python
+y_values = []
+
+for x in x_values: 
+    y = (3**x**2+x)/(x**2 +2)
+    y_values.append(y)
+```
+
+**Possible solutions**: using `numpy`
+
+```python
+# Using x_arr defined previously 
+y_arr = (3*x_arr**2 + x_arr)/(x_arr**2 + 2)
+
+```
+
+# 4. Disk Volumes
+
+**Note:** There was an error in this question. The expected output of the of the example given `total_volume = disk_volume(1.5, [1,2,3])` should be as shown below: 
+
+```{python}
+import math 
+def disk_volume(thickness,radii):
+    total = 0
+
+    for r in radii:
+        volume = (r**2)*math.pi*thickness
+        total = total + volume 
+    
+    return total
+
+# Usage example
+total_volume = disk_volume(1.5, [1,2,3])
+print(total_volume)
+```
+
+# 5. Types
+
+| Variable | Type  | Value|
+|:---------|:-----:| ----:|
+| `result1`|`float`| `9.4`|
+| `result2`|`bool` |`True`|
+| `result3`|`float`|`3.0` |
+| `result4`|`str`  |`"2026"`|
+| `result5`|`bool` |`False`|
+| `result6`|`int`  |`16`|
+
+
+# 6. Code Tracing 
+
+## 6.A
+```{python}
+data_1 = [2,4,1,3]
+data_2 = [4,3,2,3]
+for i in range(4):
+    if data_1[i] == data_2[i]:
+        print("beep")
+    elif data_1[i] >= data_2[i]:
+        print("boop")
+    elif data_1[i] <= data_2[i]:
+        print("whoop")
+    else:
+        print("Uh oh")
+```
+
+## 6.B 
+```{python}
+def foo(a,b,c):
+    if a and ((not b) or c):
+        print("a")
+    if b and c:
+        print("b")
+    elif b and not (a or c):
+        print("c")
+    else:
+        print("d")
+foo(True,False,False)
+foo(False,True, True)
+```
+
+```{python}
+nums = [ -4,3,12,2,5]
+total = 0
+for i in range(3):
+    nums[i] = nums[3]+4
+    total = total + nums[i]
+print(nums)
+print(total)
+```
+
+
+# 7. Fix mistakes 
+
+## 7.A 
+
+```python
+result = foo(7,9) #<--- input args should numbers
+```
+
+## 7.B 
+
+```python
+for i in range(len(my_list)):
+    print(my_list[i])  # <-- Should access the element with []
+```
+
+**Other possible solution**:
+
+```python
+my_list = [2,4,4,6,7,7,2,3]
+for val in my_list: 
+  print(val)
+
+```
+
+## 7.C 
+
+```python
+def find_dosage(weight):
+  dosage = 0
+  if 0 < weight < 60:
+    dosage = 0.1
+  elif weight < 90: #<--- fix, make sure mutually exclusive
+    dosage = 0.5
+  else:
+		dosage = 1
+    
+  return dosage
+```
+
+## 7.D 
+
+```python
+def make_repeated_list(base, n):
+  result = []
+  for i in range(n):
+    result.append(base)
+ 	
+  return result     # <--- fix: make sure list is returned
+```
+
+
+# 8. Helping a Friend
+
+( I'm judging 👀 your friend so much right now...jk jk )
+
+## 8.A 
+
+```python
+def calc_distance(a,v_i, t):
+    d = v_i * t + (a*t**2)/2
+    return d
+
+```
+
+## 8.B 
+
+```python
+t = 120
+a = 10
+v_i = 0
+
+d= calc_distance(t,a,v_i)
+nasa_min = 1000
+
+if d >= nasa_min:
+    print("Yey! :)")
+else:
+    print("Boo! :(")
+
+```
+
+# 9. Lists Ahoy
+
+## 9.A 
+
+**C**
+
+## 9.B 
+
+**A** and **C**
+
+## 9.C 
+
+**A** 
+
+**explanation:** it'll simply add a fourth inner list. 
+
+
+# 10. Intersection 
+
+**Explanation**: 
+
+- These aren't paired lists!
+- First start by creating an empty list which will hold the intersection 
+- The idea is to loop over **one of the two lists** (it doesn't matter which):
+    - For each item in that list, check if it's also in the other list
+    - If it's in the other list, make sure it's not already in the intersection list (because we want to keep unique values)
+
+
+```python
+def intersection(list_a, list_b):
+    result = []
+
+    for item in list_a:
+        if item in list_b and item not in result:
+            result.append(item)
+
+    return result
+```
+
+
+
+# 11. Parse Vet Data
+
+## 11.A 
+
+```python
+import csv
+
+names = []
+types = []
+ages = []
+weights = []
+vaccines = []
+
+with open("dataset_pets.csv", 'r') as file:
+    reader = csv.reader(file)
+
+    # Skip the header: Either of the below work (not both).
+    # Technically, file.readline() should happen first, but don't penalize this
+    file.readline()
+    next(reader)
+
+    for line in reader:
+        # Note: could technically skip header here too, using enumerate and if statement
+
+        names.append(line[0])
+        types.append(line[1])
+        ages.append(float(line[2])
+        weights.append(float(line[3])
+        vaccines.append(line[5])
+``` 
+
+## 11.B 
+
+```python
+dog_ages= []
+dog_vaccines = []
+for a_type, age, vaccine in zip(types, ages, vaccines):
+  if a_type == "Dog":
+    dog_ages.append(age)
+    
+    if vaccine not in dog_vaccines:
+      dog_vaccines.append(vacine)
+
+count_dogs = len(dog_ages)
+avg_dog_age = sum(dog_ages)/count_dogs
+```
+
+
+# 12. Genetic sequence 
+
+**Explanation**:
+
+- There are many possible answers for this question 
+- The idea is to loop over the characters in the full dna sequence 
+
+**Possible solution**: using `range()` and the `[]` to compare every char and it's 5 following neighbours to the TATA sequence.
+
+```python
+def has_tata(dna:list[str])-> bool:
+	target = ['T', 'A', 'T', 'A','A','A']
+  for i in range(0,len(dna)-6 +1): # +1 avoids index out of range (this was hard to figure out)
+    if dna[i]== target[0] and 
+    dna[i+1]== target[1] and 
+    dna[i+2]== target[2] and 
+    dna[i+3]== target[3] and 
+    dna[i+4]== target[4] and 
+    dna[i+5]== target[5] :
+      return True
+  return False
+
+
+```
+
+**Possible solution**: Using nested loops for a more general approach
+
+```python
+def has_tata(dna):
+  target = ['T', 'A', 'T', 'A','A','A']
+  
+  for i in range(0, len(dna)- len(target) +1):# avoids index out of range, (the +1 was hard to figure out)
+    count_similar = 0 # use of a variable to keep track of found sequence 
+    
+    for j in range(len(target)): #search loop
+      if dna[i+j] == target[j]:
+        count_similar +=1
+    
+    if count_similar == len(target):
+      return True
+  return False
+
+```
+
+**Another approach for the inner loop:**
+```python
+  is_found = True  
+  for j in range(len(target)): #search loop
+      if dna[i+j] != target[j]:
+        is_found = False   #if a single character is not matching, sets the flag to false and breaks out.
+        break
+```
+
+**Possible solution**: Found by a student! Shoutout to Patricia!
+
+```python
+def has_tata(dna_sequence):
+    target = ['T', 'A', 'T', 'A','A','A']
+
+    match_count = 0
+    for char in dna_sequence:
+        if char == target[count]:
+            if count == len(target) - 1:
+                return True
+            count += 1
+        else:
+            count = 0
+
+    return False
+```
+
+**Possible solution**: but requires the method `join()` which we aren't covered in this course. The idea is to convert the entire dna sequence to a string and the TATA sequence to a string. Then use the `in` operator which can easily check if a substring exists in a larger string. 
+
+```python
+def has_tata(dna: list[str]) -> bool:
+  target = ['T', 'A', 'T', 'A','A','A']
+  
+  dna_str = "".join(dna)
+  target_str = "".join(target)
+  
+  return target_str in dna_str
+```
