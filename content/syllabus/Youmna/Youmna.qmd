@@ -453,7 +453,7 @@ Go over:
 - Try Practice [Lists- level 3](https://john-abbott-college.github.io/SN1-Notes/topics/11_lists/exercises/lists/lists.html#level-3)
 
 ## 💻 In class
-- Completing the Assignment 3 - Part 1  <span style="color:red">Last minute questions only!</span>
+- Completing the Assignment 3 - Part 2  <span style="color:red">Last minute questions only!</span>
 - **BREAK**
 - Introduction to `zip()`, `enumerate()` and `in`
 - Quiz 8 (1%): Paired lists and filtering 
@@ -469,7 +469,7 @@ Go over:
 - Try Practice [Lists- level 3](https://john-abbott-college.github.io/SN1-Notes/topics/11_lists/exercises/lists/lists.html#level-3)
 
 ## 💻 In class
-- Completing the Assignment 3 - Part 1 
+- Completing the Assignment 3 - Part 2 
 - **BREAK**
 - Introduction to `zip()`, `enumerate()` and `in`
 
